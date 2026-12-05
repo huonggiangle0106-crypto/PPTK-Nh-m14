@@ -1,5 +1,1 @@
-Mục tiêu dự án (Objectives):
-Mô tả dữ liệu (Dataset Description): 
-Quy trình làm việc (Workflow):
-Hướng dẫn cài đặt & Thực thi (Setup Instructions):
-Giới hạn của nghiên cứu (Limitations):
+<img width="1566" height="385" alt="image" src="https://github.com/user-attachments/assets/c14af4f5-22bd-4c80-882c-24f35140fc80" />
